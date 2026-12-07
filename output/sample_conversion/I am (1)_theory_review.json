@@ -1,0 +1,471 @@
+{
+  "title": "lam",
+  "parts": [
+    {
+      "name": "Piano",
+      "measures": 108,
+      "notes": 1161,
+      "range": [
+        29,
+        93
+      ],
+      "key_signature_hypotheses": [
+        {
+          "key": "F major",
+          "correlation": 0.9256
+        },
+        {
+          "key": "D minor",
+          "correlation": 0.8223
+        },
+        {
+          "key": "A♯/B♭ major",
+          "correlation": 0.7055
+        }
+      ],
+      "tonal_sections": [
+        {
+          "measures": [
+            1,
+            8
+          ],
+          "key": "F major",
+          "confidence": "high",
+          "alternatives": [
+            {
+              "key": "F minor",
+              "correlation": 0.7327
+            },
+            {
+              "key": "C major",
+              "correlation": 0.5503
+            }
+          ]
+        },
+        {
+          "measures": [
+            9,
+            16
+          ],
+          "key": "F major",
+          "confidence": "high",
+          "alternatives": [
+            {
+              "key": "C major",
+              "correlation": 0.7137
+            },
+            {
+              "key": "D minor",
+              "correlation": 0.7082
+            }
+          ]
+        },
+        {
+          "measures": [
+            17,
+            24
+          ],
+          "key": "F major",
+          "confidence": "high",
+          "alternatives": [
+            {
+              "key": "D minor",
+              "correlation": 0.7818
+            },
+            {
+              "key": "A minor",
+              "correlation": 0.5988
+            }
+          ]
+        },
+        {
+          "measures": [
+            25,
+            32
+          ],
+          "key": "F major",
+          "confidence": "high",
+          "alternatives": [
+            {
+              "key": "D minor",
+              "correlation": 0.7835
+            },
+            {
+              "key": "A♯/B♭ major",
+              "correlation": 0.7533
+            }
+          ]
+        },
+        {
+          "measures": [
+            33,
+            40
+          ],
+          "key": "F major",
+          "confidence": "high",
+          "alternatives": [
+            {
+              "key": "C major",
+              "correlation": 0.7414
+            },
+            {
+              "key": "D minor",
+              "correlation": 0.6223
+            }
+          ]
+        },
+        {
+          "measures": [
+            41,
+            48
+          ],
+          "key": "F major",
+          "confidence": "high",
+          "alternatives": [
+            {
+              "key": "D minor",
+              "correlation": 0.7773
+            },
+            {
+              "key": "A♯/B♭ major",
+              "correlation": 0.7175
+            }
+          ]
+        },
+        {
+          "measures": [
+            49,
+            56
+          ],
+          "key": "G minor",
+          "confidence": "medium",
+          "alternatives": [
+            {
+              "key": "A♯/B♭ major",
+              "correlation": 0.5909
+            },
+            {
+              "key": "D minor",
+              "correlation": 0.5188
+            }
+          ]
+        },
+        {
+          "measures": [
+            57,
+            64
+          ],
+          "key": "D minor",
+          "confidence": "low",
+          "alternatives": [
+            {
+              "key": "G minor",
+              "correlation": 0.741
+            },
+            {
+              "key": "A♯/B♭ major",
+              "correlation": 0.709
+            }
+          ]
+        },
+        {
+          "measures": [
+            65,
+            72
+          ],
+          "key": "G minor",
+          "confidence": "medium",
+          "alternatives": [
+            {
+              "key": "A♯/B♭ major",
+              "correlation": 0.6763
+            },
+            {
+              "key": "F major",
+              "correlation": 0.6463
+            }
+          ]
+        },
+        {
+          "measures": [
+            73,
+            80
+          ],
+          "key": "D minor",
+          "confidence": "high",
+          "alternatives": [
+            {
+              "key": "D major",
+              "correlation": 0.5808
+            },
+            {
+              "key": "F♯/G♭ minor",
+              "correlation": 0.4142
+            }
+          ]
+        },
+        {
+          "measures": [
+            81,
+            88
+          ],
+          "key": "F♯/G♭ minor",
+          "confidence": "high",
+          "alternatives": [
+            {
+              "key": "F♯/G♭ major",
+              "correlation": 0.5643
+            },
+            {
+              "key": "A major",
+              "correlation": 0.5427
+            }
+          ]
+        },
+        {
+          "measures": [
+            89,
+            96
+          ],
+          "key": "F major",
+          "confidence": "high",
+          "alternatives": [
+            {
+              "key": "C major",
+              "correlation": 0.5084
+            },
+            {
+              "key": "A♯/B♭ major",
+              "correlation": 0.4898
+            }
+          ]
+        },
+        {
+          "measures": [
+            97,
+            104
+          ],
+          "key": "F major",
+          "confidence": "medium",
+          "alternatives": [
+            {
+              "key": "D minor",
+              "correlation": 0.7353
+            },
+            {
+              "key": "C major",
+              "correlation": 0.4803
+            }
+          ]
+        },
+        {
+          "measures": [
+            105,
+            108
+          ],
+          "key": "F major",
+          "confidence": "high",
+          "alternatives": [
+            {
+              "key": "A♯/B♭ major",
+              "correlation": 0.7387
+            },
+            {
+              "key": "D minor",
+              "correlation": 0.5792
+            }
+          ]
+        }
+      ],
+      "explicit_key_events": [
+        {
+          "measure": 1,
+          "key": "F major"
+        },
+        {
+          "measure": 21,
+          "key": "F major"
+        },
+        {
+          "measure": 42,
+          "key": "F major"
+        },
+        {
+          "measure": 66,
+          "key": "F major"
+        },
+        {
+          "measure": 92,
+          "key": "F major"
+        }
+      ],
+      "meters": [
+        "3/4",
+        "4/4"
+      ],
+      "explicit_accidentals": 142,
+      "tuplet_notes": 0,
+      "midi_program": 0,
+      "irregular_measures": [
+        {
+          "measure": 32,
+          "expected_quarters": 3.0,
+          "found_quarters": 2.5
+        },
+        {
+          "measure": 48,
+          "expected_quarters": 3.0,
+          "found_quarters": 2.5
+        },
+        {
+          "measure": 95,
+          "expected_quarters": 3.0,
+          "found_quarters": 3.5
+        },
+        {
+          "measure": 104,
+          "expected_quarters": 4.0,
+          "found_quarters": 0.0
+        }
+      ],
+      "recurring_rhythm_mismatch": null
+    }
+  ],
+  "measures": 108,
+  "note_count": 1161,
+  "explicit_keys": [
+    "F major"
+  ],
+  "explicit_key_events": [
+    {
+      "part": "Piano",
+      "measure": 1,
+      "key": "F major"
+    },
+    {
+      "part": "Piano",
+      "measure": 21,
+      "key": "F major"
+    },
+    {
+      "part": "Piano",
+      "measure": 42,
+      "key": "F major"
+    },
+    {
+      "part": "Piano",
+      "measure": 66,
+      "key": "F major"
+    },
+    {
+      "part": "Piano",
+      "measure": 92,
+      "key": "F major"
+    }
+  ],
+  "key_estimate": {
+    "key": "F major",
+    "correlation": 0.9256,
+    "confidence": "high",
+    "alternatives": [
+      {
+        "key": "D minor",
+        "correlation": 0.8223
+      },
+      {
+        "key": "A♯/B♭ major",
+        "correlation": 0.7055
+      },
+      {
+        "key": "C major",
+        "correlation": 0.5122
+      },
+      {
+        "key": "G minor",
+        "correlation": 0.4878
+      }
+    ]
+  },
+  "meter_changes": [
+    "3/4",
+    "4/4"
+  ],
+  "explicit_meter_events": [
+    {
+      "part": "Piano",
+      "measure": 1,
+      "meter": "3/4"
+    },
+    {
+      "part": "Piano",
+      "measure": 104,
+      "meter": "4/4"
+    }
+  ],
+  "tempos": [
+    {
+      "quarter_bpm": 216.0,
+      "source": "メトロノーム記号(付点half=72; 四分音符換算)",
+      "quarter_offset": 0.0
+    },
+    {
+      "quarter_bpm": 120.0,
+      "source": "数値テンポ指示 (quarter-note glyph=120)",
+      "quarter_offset": 257.5
+    }
+  ],
+  "explicit_accidentals": 142,
+  "tuplet_notes": 0,
+  "chord_hypotheses": [
+    {
+      "chord": "A♯/B♭ major",
+      "occurrences": 12
+    },
+    {
+      "chord": "D minor",
+      "occurrences": 11
+    },
+    {
+      "chord": "F major",
+      "occurrences": 6
+    },
+    {
+      "chord": "A♯/B♭ sus2",
+      "occurrences": 5
+    },
+    {
+      "chord": "A minor",
+      "occurrences": 4
+    },
+    {
+      "chord": "C sus4",
+      "occurrences": 4
+    },
+    {
+      "chord": "G minor7",
+      "occurrences": 3
+    },
+    {
+      "chord": "D minor7",
+      "occurrences": 2
+    },
+    {
+      "chord": "G minor",
+      "occurrences": 2
+    },
+    {
+      "chord": "C minor",
+      "occurrences": 2
+    },
+    {
+      "chord": "A♯/B♭ minor",
+      "occurrences": 2
+    },
+    {
+      "chord": "C major",
+      "occurrences": 1
+    }
+  ],
+  "warnings": [],
+  "midi_file": "I am (1).mid"
+}
